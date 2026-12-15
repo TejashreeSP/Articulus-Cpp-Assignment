@@ -1,0 +1,10 @@
+ARTICULUS C++ ASSIGNMENT
+
+Both mandatory tasks are implemented as modes in the supplied starter project.
+1 = Circle Rasterization (default)
+2 = Best-Fit Circle
+Problem 2: click points, G = fit, C = clear
+Esc = exit
+
+Build the included Visual Studio solution as Win32. See README.md for details.
+The included GLUT dependency is Win32 only. Windows GUI build/runtime verification remains to be performed on the target machine.
